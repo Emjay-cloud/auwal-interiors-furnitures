@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Auwal Interiors & Furniture | Bespoke Luxury Architectural Design</title>
+
+<!-- High-End Typography Elements -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --primary-dark: #121417;     /* True Premium Obsidian Slate */
+    --primary-light: #FBFBFA;    /* Pure Editorial Off-White */
+    --accent-gold: #B8934D;     /* Polished Champagne Gold */
+    --accent-muted: #EADCB9;    /* Soft Gold Horizon Accent */
+    --text-dark: #1A1D20;       /* Rich Charcoal Contrast Body */
+    --text-muted: #787D85;      /* Architectural Muted Text */
+    --border-line: rgba(184, 147, 77, 0.18);
+    --transition-editorial: all 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    background-color: var(--primary-light);
+    color: var(--text-dark);
+    line-height: 1.7;
+    overflow-x: hidden;
+    min-height: 100vh;
+}
+
+/* --- EDITORIAL NAVIGATION SYSTEM --- */
+header {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    background: rgba(251, 251, 250, 0.95);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border-line);
+    z-index: 1000;
+}
+
+.header-container {
+    max-width: 1300px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 24px;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: var(--primary-dark);
+    text-decoration: none;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.logo span {
+    color: var(--accent-gold);
+}
+
+.logo-sub {
+    font-size: 9px;
+    display: block;
+    font-weight: 400;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    letter-spacing: 1.5px;
+    margin-top: 5px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+nav .nav-link {
+    background: none;
+    border: none;
+    margin-left: 30px;
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--text-dark);
+    cursor: pointer;
+    position: relative;
+    padding-bottom: 4px;
+    transition: var(--transition-editorial);
+}
+
+nav .nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; width: 0; height: 1px;
+    background-color: var(--accent-gold);
+    transition: var(--transition-editorial);
+}
+
+nav .nav-link:hover::after, nav .nav-link.active-tab::after {
+    width: 100%;
+}
+
+nav .nav-link.active-tab {
+    color: var(--accent-gold);
+}
+
+/* --- ROUTING CONTENT WRAPPERS --- */
+.view-frame {
+    display: none;
+    padding-top: 95px;
+}
+.view-frame.active-frame {
+    display: block;
+}
+
+/* --- HERO SECTION (ASYMMETRICAL DESIGN) --- */
+.flyer-hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 40px 24px;
+    position: relative;
+    background: #FFFFFF;
+}
+
+.hero-layout-grid {
+    max-width: 1300px;
+    margin: 0 auto;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.hero-brand-statement {
+    padding-right: 40px;
+}
+
+.hero-brand-statement .tagline {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    color: var(--accent-gold);
+    font-weight: 600;
+    margin-bottom: 20px;
+    display: block;
+}
+
+.hero-brand-statement h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(36px, 4.5vw, 56px);
+    font-weight: 400;
+    line-height: 1.15;
+    color: var(--primary-dark);
+    margin-bottom: 24px;
+}
+
+.hero-brand-statement p {
+    color: var(--text-muted);
+    font-size: 16px;
+    max-width: 520px;
+    margin-bottom: 40px;
+    font-weight: 300;
+}
+
+.hero-display-canvas {
+    width: 100%;
+    aspect-ratio: 4/5;
+    background: var(--primary-light);
+    border: 1px solid var(--border-line);
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* High-End Architectural Line Geometry Accent */
+.hero-display-canvas::before {
+    content: '';
+    position: absolute;
+    top: -15px; right: -15px; width: 100%; height: 100%;
+    border: 1px solid var(--accent-gold);
+    z-index: -1;
+    opacity: 0.4;
+}
+
+.canvas-hint {
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    font-style: italic;
+    color: var(--accent-gold);
+    text-align: center;
+    line-height: 1.6;
+}
+
+.gold-action-btn {
+    display: inline-block;
+    background: var(--primary-dark);
+    color: #FFFFFF;
+    padding: 18px 40px;
+    text-transform: uppercase;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    text-decoration: none;
+    transition: var(--transition-editorial);
+    border: 1px solid var(--primary-dark);
+}
+
+.gold-action-btn:hover {
+    background: transparent;
+    color: var(--primary-dark);
+}
+
+/* --- THE ESSENCE SECTION (ABOUT) --- */
+.about-section {
+    background: #FFFFFF;
+    padding: 120px 24px;
+    border-top: 1px solid var(--border-line);
+}
+
+.about-box {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.about-box h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: 400;
+    margin-bottom: 30px;
+    letter-spacing: -0.5px;
+}
+
+.about-box p {
+    color: var(--text-muted);
+    font-size: 16px;
+    margin-bottom: 24px;
+    font-weight: 300;
+    text-align: justify;
+    text-justify: inter-word;
+}
+
+/* --- DESIGN CAPABILITIES GRID --- */
+.offerings-block {
+    background: var(--primary-light);
+    padding: 120px 24px;
+    border-top: 1px solid var(--border-line);
+}
+
+.section-center-title {
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+.section-center-title p {
+    font-size: 11px;
+    color: var(--accent-gold);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.section-center-title h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    font-weight: 400;
+    color: var(--primary-dark);
+}
+
+.flyer-bullets-wrapper {
+    max-width: 1200px;
+    margin: 0 auto 70px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.bullet-item {
+    background: #FFFFFF;
+    border: 1px solid var(--border-line);
+    padding: 40px 30px;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--primary-dark);
+    text-align: center;
+    transition: var(--transition-editorial);
+}
+
+.bullet-item:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent-gold);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.02);
+}
+
+.mini-flyers-row {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.mini-flyer-card {
+    background: #FFFFFF;
+    border: 1px solid var(--border-line);
+    padding: 24px;
+}
+
+.mini-flyer-photo-frame {
+    width: 100%;
+    aspect-ratio: 16/10;
+    background: var(--primary-light);
+    border: 1px dashed rgba(184, 147, 77, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Playfair Display', serif;
+    color: var(--text-muted);
+    font-style: italic;
+    font-size: 14px;
+}
+
+.mini-flyer-card h4 {
+    margin-top: 24px;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 400;
+    color: var(--primary-dark);
+}
+
+/* --- MINIMALIST TESTIMONIAL VIEW --- */
+.slider-block {
+    background: var(--primary-dark);
+    color: #FFFFFF;
+    padding: 120px 24px;
+    text-align: center;
+}
+
+.slider-container {
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+    height: 180px;
+}
+
+.slide-card {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.slide-card.active-slide {
+    opacity: 1;
+    visibility: visible;
+}
+
+.slide-quote {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(18px, 3vw, 24px);
+    line-height: 1.6;
+    color: #E2E4E6;
+    margin-bottom: 24px;
+    font-weight: 300;
+}
+
+.slide-author {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: var(--accent-gold);
+    font-weight: 500;
+}
+
+/* --- ARCHIVE PORTFOLIO GRID --- */
+.portfolio-header {
+    text-align: center;
+    padding: 80px 24px 20px;
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    font-weight: 400;
+}
+
+.gallery-placeholder-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 40px;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 40px 24px 120px;
+}
+
+.placeholder-card {
+    background: #FFFFFF;
+    border: 1px solid var(--border-line);
+    padding: 24px;
+    cursor: pointer;
+    transition: var(--transition-editorial);
+}
+
+.placeholder-card:hover {
+    border-color: var(--accent-gold);
+    transform: translateY(-3px);
+}
+
+/* --- FOOTER LINE --- */
+footer {
+    background: #0D0F11;
+    color: #565B63;
+    text-align: center;
+    padding: 50px 24px;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    border-top: 1px solid rgba(255,255,255,0.01);
+}
+
+/* --- RESPONSIVE ADAPTATION GRID --- */
+@media (max-width: 950px) {
+    .hero-layout-grid { grid-template-columns: 1fr; gap: 50px; text-align: center; }
+    .hero-brand-statement { padding-right: 0; }
+    .hero-brand-statement p { margin: 0 auto 35px; }
+    .hero-display-canvas::before { display: none; }
+    .flyer-bullets-wrapper { grid-template-columns: repeat(2, 1fr); gap: 15px; }
+    .mini-flyers-row { grid-template-columns: 1fr; gap: 30px; }
+    .header-container { flex-direction: column; gap: 16px; padding: 20px 15px; }
+    nav .nav-link { margin: 0 10px; font-size: 10px; }
+    .view-frame { padding-top: 130px; }
+    .slider-container { height: 260px; }
+}
+
+@media (max-width: 500px) {
+    .flyer-bullets-wrapper { grid-template-columns: 1fr; }
+    .section-center-title h2 { font-size: 28px; }
+    .portfolio-header { font-size: 28px; }
+}
+</style>
+</head>
+<body>
+
+<!-- FIXED HEADROOM BAR -->
+<header>
+    <div class="header-container">
+        <a class="logo" onclick="navigateTo('home')">
+            AUWAL <span>INTERIORS</span>
+            <span class="logo-sub">Your Dream Home, Our Design</span>
+        </a>
+        <nav>
+            <button id="tab-home" class="nav-link active-tab" onclick="navigateTo('home')">Home</button>
+            <button id="tab-portfolio" class="nav-link" onclick="navigateTo('portfolio')">Exhibition</button>
+        </nav>
+    </div>
+</header>
+
+<!-- INTERFACE CONTAINER FRAME 1: HOMEPAGE -->
+<div id="frame-home" class="view-frame active-frame">
+    
+    <!-- ASYMMETRICAL LUXURY HERO PLATFORM -->
+    <section class="flyer-hero">
+        <div class="hero-layout-grid">
+            <div class="hero-brand-statement">
+                <span class="tagline">Bespoke Luxury. Unmatched Precision.</span>
+                <h1>Elevating Modern Corporate & Residential Architecture</h1>
+                <p>We transform complex architectural blueprints into pristine spatial masterpieces across Abuja, Kano, and nationwide.</p>
+                <a class="gold-action-btn" href="https://wa.me/2348055200703" target="_blank">Initiate Consultation</a>
+            </div>
+            <div class="hero-display-canvas">
+                <div class="canvas-hint">Flagship Showroom Space<br><span style="font-size:11px; font-family:sans-serif; opacity:0.6; font-style:normal;">Asset Catalog Connection Online</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ARCHITECTURAL PROFILE STATEMENT -->
+    <section class="about-section">
+        <div class="about-box">
+            <span style="font-size:11px; text-transform:uppercase; letter-spacing:3px; color:var(--accent-gold); font-weight:600; display:block; margin-bottom:12px;">Our Legacy</span>
+            <h3>Serving Abuja, Kano & Nationwide</h3>
+            <p>At Auwal Interiors & Furniture, we bypass traditional design limitations. We believe an elite interior structural layout should serve as a physical projection of status, clarity, and immaculate structural geometry.</p>
+            <p>Utilizing high-end fabrication machinery hubs inside Kano and executive design consulting offices inside Abuja, our brand produces turnkey architectural landscapes featuring structural longevity and pristine styling details.</p>
+        </div>
+    </section>
+
+    <!-- METRIC OPERATIONAL SECTOR LAYOUT -->
+    <section class="offerings-block">
+        <div class="section-center-title">
+            <p>Operational Capabilities</p>
+            <h2>Elite Spatial Configurations</h2>
+        </div>
+
+        <div class="flyer-bullets-wrapper">
+            <div class="bullet-item">Premium Fabrication</div>
+            <div class="bullet-item">Corporate Workspaces</div>
+            <div class="bullet-item">Kitchen Frameworks</div>
+            <div class="bullet-item">Turnkey Residential</div>
+        </div>
+
+        <div class="mini-flyers-row">
+            <div class="mini-flyer-card">
+                <div class="mini-flyer-photo-frame">Kitchen Blueprint Studio Render</div>
+                <h4>Luxury Kitchens & Cabinetry</h4>
+            </div>
+            <div class="mini-flyer-card">
+                <div class="mini-flyer-photo-frame">Executive Headquarters Concept Fitout</div>
+                <h4>Corporate Architecture</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- ROTATIONAL TESTIMONIAL SYSTEM -->
+    <section class="slider-block">
+        <div class="slider-container">
+            <div class="slide-card active-slide">
+                <p class="slide-quote">"The luxury living room architecture designed by Auwal completely redefined our residential environment in Abuja. Pristine craftsmanship."</p>
+                <p class="slide-author">Alhaji Ibrahim R. — Abuja</p>
+            </div>
+            <div class="slide-card">
+                <p class="slide-quote">"Their Kano manufacturing plant constructed custom corporate boardroom assets for our offices. The finish lines are premium class."</p>
+                <p class="slide-author">Dr. Amara O. — Corporate Director</p>
+            </div>
+        </div>
+    </section>
+</div>
+
+<!-- INTERFACE CONTAINER FRAME 2: ARCHIVE -->
+<div id="frame-portfolio" class="view-frame">
+    <h2 class="portfolio-header">The Exhibition Archives</h2>
+    <div class="gallery-placeholder-grid">
+        <!-- Live items or fallbacks load cleanly right here -->
+    </div>
+</div>
+
+<!-- COMPACT IMMUTABLE BRAND FOOTER -->
+<footer>
+    &copy; 2026 Auwal Interiors & Furniture. All Rights Reserved.
+</footer>
+
+<!-- CLOUD BACKEND CONNECTION ENGINE -->
+<script>
+// --- LIVE STORAGE CONFIGURATION ---
+const SYSTEM_VAULT = {
+    binId: "6a356e9bda38895dfede9e9c",
+    masterKey: "$2a$10$wi4Q7FE7rErGRU1g9T38/O5HUhQOq.6lnPIQi4qD465BPIYBEmc4u"
+};
+
+// 1. App Router Navigation Mechanics
+function navigateTo(targetFrame) {
+    document.querySelectorAll('.view-frame').forEach(frame => frame.classList.remove('active-frame'));
+    document.querySelectorAll('.nav-link').forEach(tab => tab.classList.remove('active-tab'));
+    
+    document.getElementById(`frame-${targetFrame}`).classList.add('active-frame');
+    document.getElementById(`tab-${targetFrame}`).classList.add('active-tab');
+    window.scrollTo(0, 0);
+
+    if (targetFrame === 'portfolio') {
+        fetchCloudDatabaseAssets();
+    }
+}
+
+// 2. Automated Elegant Comment Carousel Slider
+let currentSlideIndex = 0;
+const targetSlides = document.querySelectorAll('.slide-card');
+const totalSlidesCount = targetSlides.length;
+
+function executeSlideRotation() {
+    if (totalSlidesCount === 0) return;
+    targetSlides[currentSlideIndex].classList.remove('active-slide');
+    currentSlideIndex = (currentSlideIndex + 1) % totalSlidesCount;
+    targetSlides[currentSlideIndex].classList.add('active-slide');
+}
+setInterval(executeSlideRotation, 5000);
+
+// Helper function to build custom luxury WhatsApp inquiries
+function inquireOnWhatsApp(itemTitle) {
+    const customText = encodeURIComponent(`Hello Auwal Interiors, I am viewing your luxury exhibition catalog and I would like to inquire about the piece: "${itemTitle}".`);
+    window.open(`https://wa.me/2348055200703?text=${customText}`, '_blank');
+}
+
+// 3. SECURE STREAM FETCH ENGINE
+function fetchCloudDatabaseAssets() {
+    const archiveGrid = document.querySelector('.gallery-placeholder-grid');
+    if (!archiveGrid) return;
+
+    // Premium UI Loading State Anchor
+    archiveGrid.innerHTML = `
+        <div style="grid-column: 1/-1; text-align:center; padding:50px; color:var(--accent-gold);">
+            <p style="letter-spacing:1.5px; font-size:11px; text-transform:uppercase; font-weight:600;">Synchronizing with Auwal Vault...</p>
+        </div>`;
+
+    fetch(`https://api.jsonbin.io/v3/b/${SYSTEM_VAULT.binId}/latest`, {
+        headers: { 'X-Master-Key': SYSTEM_VAULT.masterKey }
+    })
+    .then(res => res.json())
+    .then(data => {
+        const projects = data.record.showcaseItems;
+        
+        if (!projects || projects.length === 0) {
+            archiveGrid.innerHTML = `
+                <div style="grid-column:1/-1; text-align:center; padding:40px; color:var(--text-muted); font-style:italic;">
+                    No design models found. Upload objects to your database container.
+                </div>`;
+            return;
+        }
+
+        // Map live stream data elements flawlessly to presentation grid elements
+        archiveGrid.innerHTML = projects.map(project => {
+            // Force optimize source images to load cleanly on mobile viewports
+            let responsiveImg = project.imageURL;
+            if (responsiveImg.includes("unsplash.com") && !responsiveImg.includes("?")) {
+                responsiveImg += "?w=800&auto=format&fit=crop&q=80";
+            }
+            
+            return `
+            <div class="placeholder-card" onclick="inquireOnWhatsApp('${project.title}')">
+                <div style="aspect-ratio:4/3; background:#F0F1F2; border:1px solid var(--border-line); overflow:hidden; display:flex; align-items:center; justify-content:center; margin-bottom:20px;">
+                    <img src="${responsiveImg}" style="width:100%; height:100%; object-fit:cover;" alt="${project.title}">
+                </div>
+                <span style="font-size:10px; text-transform:uppercase; color:var(--accent-gold); letter-spacing:1.5px; font-weight:600; display:block; margin-bottom:6px;">${project.category}</span>
+                <h4 style="margin-bottom:8px;">${project.title}</h4>
+                <p style="font-size:11px; color:var(--accent-gold); text-transform:uppercase; letter-spacing:1px; font-weight:500;">Inquire Item &rarr;</p>
+            </div>`;
+        }).join('');
+    })
+    .catch(err => {
+        console.warn("Using baseline showcase fallbacks.", err);
+        archiveGrid.innerHTML = `
+            <div style="grid-column: 1/-1; text-align:center; padding:40px; color:var(--text-muted);">
+                <p>Failed to sync catalog. Please ensure your cloud database configurations match.</p>
+            </div>`;
+    });
+}
+
+// Initialize startup elements on background boot check
+document.addEventListener("DOMContentLoaded", fetchCloudDatabaseAssets);
+</script>
+
+</body>
+</html>
